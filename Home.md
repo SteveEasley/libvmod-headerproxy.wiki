@@ -17,7 +17,7 @@ formatted list of headers it wants the vmod to add.
 
 For installation and vmod method details see the [README](https://github.com/SteveEasley/libvmod-headerproxy/blob/master/README.rst).
 
-Also check out the [canonical example](https://github.com/SteveEasley/libvmod-headerproxy/example/) for inspiration.
+Also check out the [canonical example](https://github.com/SteveEasley/libvmod-headerproxy/tree/master/example) for inspiration.
 ## USAGE
 
 Usage involves:
