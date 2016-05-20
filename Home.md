@@ -2,8 +2,9 @@
 
 Varnish vmod that proxies every client request coming into Varnish to a url running the scripting language of your choice (PHP, Node, Python, etc), and subsequently adds custom headers to the client request and response. Your web script controls the headers that are added.
 
-For additional detail see the [README](https://github.com/SteveEasley/libvmod-headerproxy/blob/master/README.rst).
+For installation and vmod method details see the [README](https://github.com/SteveEasley/libvmod-headerproxy/blob/master/README.rst).
 
+Also check out the [canonical example](https://github.com/SteveEasley/libvmod-headerproxy/example/) for inspiration.
 ## USAGE
 
 Usage involves:
