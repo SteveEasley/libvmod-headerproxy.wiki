@@ -1,6 +1,6 @@
 # Varnish Header Proxy VMOD
 
-
+Varnish vmod that proxies every client request coming into Varnish to a url running the scripting language of your choice (PHP, Node, Python, etc), and subsequently adds custom headers to the client request and response. Your web script controls the headers that are added.
 
 ## USAGE
 
