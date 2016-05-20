@@ -2,6 +2,19 @@
 
 Varnish vmod that proxies every client request coming into Varnish to a url running the scripting language of your choice (PHP, Node, Python, etc), and subsequently adds custom headers to the client request and response. Your web script controls the headers that are added.
 
+You might be asking yourself, why would I add latency to my super fast cached
+responses by adding an extra HTTP call? Doesn't that defeat the pupose of a
+caching proxy? It's a great question. The answer is yes, it does add latency.
+The amount of latency of course is dependant on how fast your web script is.
+What the vmod gives you is additional ways to integrate Varnish into your stack
+that you might not have had before, or were just too complex. Remember that in
+addition to fast client responses, Varnish also keeps potentially expensive
+traffic off your backend, so the more ways you can use it the better.
+
+Note that the web script you send requests to does not actually modify the
+client request or response directly. Instead your script outputs a json
+formatted list of headers it wants the vmod to add.
+
 For installation and vmod method details see the [README](https://github.com/SteveEasley/libvmod-headerproxy/blob/master/README.rst).
 
 Also check out the [canonical example](https://github.com/SteveEasley/libvmod-headerproxy/example/) for inspiration.
