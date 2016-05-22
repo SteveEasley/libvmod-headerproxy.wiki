@@ -1,6 +1,6 @@
 # Varnish Header Proxy VMOD
 
-Varnish vmod that proxies every client request coming into Varnish to a url running the scripting language of your choice (PHP, Node, Python, etc), and subsequently adds custom headers to the client request and response. Your web script controls the headers that are added.
+Varnish vmod that enables you to add custom HTTP headers to the client request and response via whatever native programming language you prefer (PHP, Node, Ruby, Python, etc).
 
 You might be asking yourself, why would I add latency to my super fast cached
 responses by adding an extra HTTP call? Doesn't that defeat the pupose of a
